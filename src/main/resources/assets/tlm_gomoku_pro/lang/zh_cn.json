@@ -1,0 +1,21 @@
+{
+  "tlm_gomoku_pro.configuration.title": "五子棋 配置",
+  "tlm_gomoku_pro.configuration.section.tlm_gomoku_pro.common.toml": "五子棋 配置",
+  "tlm_gomoku_pro.configuration.section.tlm_gomoku_pro.common.toml.title": "五子棋 配置",
+
+  "tlm_gomoku_pro.configuration.thinkTimeMs": "思考时间",
+  "tlm_gomoku_pro.configuration.thinkTimeMs.tooltip": "AI 思考时间 (毫秒)。1~60,000",
+
+  "tlm_gomoku_pro.configuration.hashSize": "置换表大小",
+  "tlm_gomoku_pro.configuration.hashSize.tooltip": "置换表大小。选择“禁用”相当于不分配内存。",
+
+  "tlm_gomoku_pro.configuration.hashSize.DISABLED": "禁用",
+  "tlm_gomoku_pro.configuration.hashSize.MB_4": "4 MB",
+  "tlm_gomoku_pro.configuration.hashSize.MB_8": "8 MB",
+  "tlm_gomoku_pro.configuration.hashSize.MB_16": "16 MB",
+  "tlm_gomoku_pro.configuration.hashSize.MB_32": "32 MB",
+  "tlm_gomoku_pro.configuration.hashSize.MB_64": "64 MB",
+
+  "tlm_gomoku_pro.configuration.maxDepth": "最大搜索深度",
+  "tlm_gomoku_pro.configuration.maxDepth.tooltip": "AI 的最大搜索深度。1~128"
+}

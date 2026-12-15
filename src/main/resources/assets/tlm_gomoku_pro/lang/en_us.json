@@ -1,0 +1,21 @@
+{
+  "tlm_gomoku_pro.configuration.title": "Gomoku Pro Configs",
+  "tlm_gomoku_pro.configuration.section.tlm_gomoku_pro.common.toml": "Gomoku Pro Configs",
+  "tlm_gomoku_pro.configuration.section.tlm_gomoku_pro.common.toml.title": "Gomoku Pro Configs",
+
+  "tlm_gomoku_pro.configuration.thinkTimeMs": "Think Time",
+  "tlm_gomoku_pro.configuration.thinkTimeMs.tooltip": "AI think time in milliseconds. ",
+
+  "tlm_gomoku_pro.configuration.hashSize": "Hash Size",
+  "tlm_gomoku_pro.configuration.hashSize.tooltip": "Transposition table size. Select DISABLED to allocate no memory.",
+
+  "tlm_gomoku_pro.configuration.hashSize.DISABLED": "DISABLED",
+  "tlm_gomoku_pro.configuration.hashSize.MB_4": "4 MB",
+  "tlm_gomoku_pro.configuration.hashSize.MB_8": "8 MB",
+  "tlm_gomoku_pro.configuration.hashSize.MB_16": "16 MB",
+  "tlm_gomoku_pro.configuration.hashSize.MB_32": "32 MB",
+  "tlm_gomoku_pro.configuration.hashSize.MB_64": "64 MB",
+
+  "tlm_gomoku_pro.configuration.maxDepth": "Max Search Depth",
+  "tlm_gomoku_pro.configuration.maxDepth.tooltip": "Maximum search depth for the AI."
+}

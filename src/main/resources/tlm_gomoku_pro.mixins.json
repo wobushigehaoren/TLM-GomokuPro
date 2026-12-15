@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "com.wobushigehaoren.gomokupro.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MaidGomokuAIMixin",
+    "TileEntityGomokuMixin",
+    "BlockGomokuMixin",
+    "BlockGomokuShapeMixin",
+    "BlockGomokuClickMixin",
+    "GomokuRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
