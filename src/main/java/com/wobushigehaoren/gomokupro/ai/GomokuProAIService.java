@@ -80,13 +80,11 @@ public class GomokuProAIService extends ZhiZhangAIService {
         // 读枚举的 mb 值
         int hash = Config.HASH_SIZE.get().mb;
         // 如果玩家选了禁用(0)，为了引擎不崩溃，给个 1MB 的极小值。
-        // (Rapfi 的置换表极快，其实 1MB 对单步计算也够用了)
         if (hash == 0) {
             hash = 1;
         }
         int time = Config.THINK_TIME_MS.get();
         int depth = Config.MAX_DEPTH.get();
-        // vcf 配置在新 API 中不单独开关：MovePicker 会自动按对手 flex4 进入 VCF
 
         ThreadPool pool = getThreadPool(hash);
         if (pool == null) {
